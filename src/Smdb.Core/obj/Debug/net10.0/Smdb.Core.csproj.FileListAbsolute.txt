@@ -1,0 +1,16 @@
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\Smdb.Core.csproj.AssemblyReference.cache
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\Smdb.Core.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\Smdb.Core.AssemblyInfoInputs.cache
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\Smdb.Core.AssemblyInfo.cs
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\Smdb.Core.csproj.CoreCompileInputs.cache
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\Smdb.Core.sourcelink.json
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\bin\Debug\net10.0\Smdb.Core.deps.json
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\bin\Debug\net10.0\Smdb.Core.dll
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\bin\Debug\net10.0\Smdb.Core.pdb
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\bin\Debug\net10.0\Shared.dll
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\bin\Debug\net10.0\Shared.pdb
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\Smdb.Core.csproj.Up2Date
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\Smdb.Core.dll
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\refint\Smdb.Core.dll
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\Smdb.Core.pdb
+c:\Users\Zarynes\Projects\SimpleMDB\src\Smdb.Core\obj\Debug\net10.0\ref\Smdb.Core.dll
